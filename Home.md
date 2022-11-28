@@ -3,8 +3,8 @@
   * [Analyseren](#Analyseren)
   * [Ontwerpen](#Ontwerpen)
   * [Bouwen](#Bouwen)
-  * [Integreren] (#Integreren)
-  * [Testen] (#Testen)
+  * [Analyseren](#Analyseren)
+  * [Analyseren](#Analyseren)
 
 ## Analyseren 
 Na mijn assessment werd mij voorgesteld om een andere user story te kiezen bij Vinimini. Dit heb ik dan ook zeker gedaan. Ik heb nu voor user story 12 gekozen. 
