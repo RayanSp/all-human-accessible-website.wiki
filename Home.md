@@ -14,8 +14,10 @@ Ik ben begonnen met het kijken naar de mogelijkheden, ik heb naar het werk gekek
 ## Ontwerpen 
 Ik had eigenlijk erg simpele ontwerpen, ik wilde eerst een pagina maken waar je een account aan moesten maken. Mijn idee was om een simpele navbar te maken, met daaronder een formulier met een paar invoervelden. 
 
+Verder zou ik een tweede pagina maken, 
+
 ## Bouwen
-Vervolgens ben ik begonnen met het bouwen van deze pagina, dat ging eigenlijk vrij soepel. Het ging sneller dan verwacht.
+Vervolgens ben ik begonnen met het bouwen van de eerste pagina, dat ging eigenlijk vrij soepel. Het ging sneller dan verwacht. Het zag er goed uit naar mijn mening, daarom was het tijd om voor feedback te vragen. 
 
 ## Integreren 
 Ik heb mijn pagina een live url gegeven en heb vervolgens aan mede-studenten en docenten gevraagd om issues in te schieten. Tot nu toe ben ik bezig geweest met enkele van deze issues te verwerken en ben ik ook met andere opdrachten aan de slag geweest. 
