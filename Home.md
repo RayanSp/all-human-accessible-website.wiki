@@ -17,7 +17,7 @@ Ik had eigenlijk erg simpele ontwerpen, ik wilde eerst een pagina maken waar je 
 Hieronder zie je mijn schetsen voor de pagina:
 
 ![Foto 12-01-2023 17 46 18](https://user-images.githubusercontent.com/112861069/212128799-523597c5-9419-4149-a84e-65d5e8be7126.jpg)
-![Uploading Foto 12-01-2023 17 46 15.jpg…]()
+![Foto 12-01-2023 17 46 15](https://user-images.githubusercontent.com/112861069/212128947-9600af78-4188-4802-8102-9d1c5406603a.jpg)
 ![Foto 12-01-2023 17 46 38](https://user-images.githubusercontent.com/112861069/212128820-57f86811-c987-496b-9e50-088f56d3da8d.jpg)
 
 
