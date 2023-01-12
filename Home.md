@@ -16,6 +16,12 @@ Ik had eigenlijk erg simpele ontwerpen, ik wilde eerst een pagina maken waar je 
 
 Hieronder zie je mijn schetsen voor de pagina:
 
+![Foto 12-01-2023 17 46 18](https://user-images.githubusercontent.com/112861069/212128799-523597c5-9419-4149-a84e-65d5e8be7126.jpg)
+![Uploading Foto 12-01-2023 17 46 15.jpg…]()
+![Foto 12-01-2023 17 46 38](https://user-images.githubusercontent.com/112861069/212128820-57f86811-c987-496b-9e50-088f56d3da8d.jpg)
+
+
+
 ## Bouwen
 Vervolgens ben ik begonnen met het bouwen van de eerste pagina, dat ging eigenlijk vrij soepel. Het ging sneller dan verwacht, ik denk mede omdat we al eerder een workshop hebben gehad over het maken van een formulier. Mijn eerste en voorlopig enigste obstakel was de button op de juiste positie te krijgen. Dit lukte niet helemaal gezien ik, 'display: block' gebruikte. Ik heb dit veranderd naar 'display: inline-flex'. Hierdoor kon ik makkelijker de buttons op een goede positie krijgen. De pagina zag er goed uit naar mijn mening, daarom was het tijd om voor feedback te vragen. 
 
